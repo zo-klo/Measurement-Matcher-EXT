@@ -1,6 +1,10 @@
 # Measurement Matcher
 
-A Chrome extension that compares TheRealReal garment measurements with saved waist, bust, hip, inseam, rise, and leg-opening preferences, supports independent smaller/larger allowances for each measurement, filters supported product grids, and saves checked listing observations for CSV download.
+Now available for install via the Chrome extension store! 
+
+https://chromewebstore.google.com/detail/measurement-matcher/oiogmchnbpebanjkndjncckiejjjmdib?authuser=0&hl=en 
+
+This is a Chrome extension that compares TheRealReal garment measurements with saved waist, bust, hip, inseam, rise, and leg-opening preferences, supports independent smaller/larger allowances for each measurement, filters supported product grids, and saves checked listing observations for CSV download.
 
 See [the project README](Measurement%20Matcher%20EXT/README.md) for the shopping workflow and [export specifications](EXPORTS.md) for CSV fields. This root directory is the source of truth for runtime code; the build keeps the older loadable `Measurement Matcher EXT` copy in sync.
 
